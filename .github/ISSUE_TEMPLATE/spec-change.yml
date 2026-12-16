@@ -1,0 +1,56 @@
+name: Spec change proposal
+description: Propose a change to the PIBUS or ARTIS specification.
+title: "[spec] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for proposing a change. Please describe the problem before
+        the solution. Breaking changes need a longer public comment period;
+        see GOVERNANCE.md.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem does the current specification have? What fails in practice?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Concrete use case
+      description: Show a real example, ideally with a JSON snippet.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What exactly should change? New field, changed limit, clarified rule?
+    validations:
+      required: true
+  - type: dropdown
+    id: compatibility
+    attributes:
+      label: Compatibility impact
+      options:
+        - Clarification, no breaking change
+        - Additive change (new optional field or value)
+        - Breaking change for existing files
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Could this be solved with extensions, documentation, or a platform change?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues and discussions.
+          required: true
+        - label: I have read GOVERNANCE.md.
+          required: true

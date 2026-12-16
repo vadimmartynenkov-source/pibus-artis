@@ -1,0 +1,37 @@
+name: Submit an example
+description: Share a structured idea in PIBUS or ARTIS format.
+title: "[example] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The preferred way is a pull request that adds a JSON file to
+        `examples/`. If you prefer, paste the JSON here and a maintainer can
+        help move it into the repository.
+  - type: dropdown
+    id: standard
+    attributes:
+      label: Standard
+      options:
+        - PIBUS (applied idea)
+        - ARTIS (creative idea)
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: JSON
+      description: Paste the full JSON object. It must validate against the v0.1.0 schema.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: ru / en / ...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Is this your idea? Did you use AI assistance to structure it? Anything else?

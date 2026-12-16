@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pibus-artis:schema:pibus:0.1.0",
+  "title": "PIBUS idea",
+  "description": "An applied idea described with the PIBUS standard, version 0.1.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "standard",
+    "standardVersion",
+    "title",
+    "teaser",
+    "tags",
+    "origin",
+    "why"
+  ],
+  "properties": {
+    "standard": {
+      "const": "pibus"
+    },
+    "standardVersion": {
+      "const": "0.1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$",
+      "description": "Optional stable identifier (UUID) assigned by the author or platform."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120,
+      "description": "The essence of the idea in one line."
+    },
+    "teaser": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 280,
+      "description": "A short hook that explains why the idea matters."
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 32
+      },
+      "description": "Search and discovery keywords."
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1500,
+      "description": "How and why the idea appeared: context and trigger."
+    },
+    "why": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1500,
+      "description": "What value the idea creates and for whom."
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{1,8})*$",
+      "description": "Language of the description as a BCP 47-like tag, for example 'ru' or 'en'."
+    },
+    "author": {
+      "$ref": "#/$defs/author"
+    },
+    "license": {
+      "$ref": "#/$defs/license"
+    },
+    "selfAssessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "practical": {
+          "$ref": "#/$defs/score"
+        },
+        "innovative": {
+          "$ref": "#/$defs/score"
+        },
+        "brief": {
+          "$ref": "#/$defs/score"
+        },
+        "understandable": {
+          "$ref": "#/$defs/score"
+        },
+        "specific": {
+          "$ref": "#/$defs/score"
+        }
+      },
+      "description": "Optional author-reported self-assessment against the five PIBUS criteria."
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Platform-specific metadata. Keys SHOULD be namespaced."
+    }
+  },
+  "$defs": {
+    "score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "url": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 300,
+          "pattern": "^https?://"
+        }
+      }
+    },
+    "license": {
+      "type": "string",
+      "enum": [
+        "unspecified",
+        "all-rights-reserved",
+        "CC0-1.0",
+        "CC-BY-4.0",
+        "CC-BY-SA-4.0",
+        "CC-BY-NC-4.0"
+      ]
+    }
+  }
+}

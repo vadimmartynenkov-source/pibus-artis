@@ -1,0 +1,11 @@
+name: Question or feedback
+description: Ask a question about the standard or share general feedback.
+title: "[question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or feedback
+      description: What are you trying to do, and what is unclear or missing?
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+{
+  "name": "pibus-artis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open standards for describing ideas: PIBUS and ARTIS",
+  "license": "SEE LICENSE IN LICENSES.md",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs"
+  }
+}
