@@ -31,6 +31,10 @@ are to be interpreted as described in RFC 2119.
   in a later version. Use `extensions` if you need to record additional
   context in the meantime.
 
+In one line: **PIBUS describes what an idea does; ARTIS describes what it
+evokes.** The criteria behind those two lenses are evaluation questions, not
+additional fields of the file.
+
 ## 4. Canonical structure
 
 A file contains exactly one idea. The canonical representation is a UTF-8

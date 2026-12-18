@@ -5,6 +5,17 @@ minutes.
 
 > Русская версия: [quickstart.ru.md](quickstart.ru.md)
 
+## Before you publish
+
+A public idea card is a public disclosure. It may affect the novelty of a
+later patent application. The format does not protect the idea itself, prove
+authorship, or grant exclusive rights; `author` and `license` are
+declarations, not legal protection. If you intend to patent or commercialize
+an idea, talk to an intellectual-property professional before publishing. The
+license covers the description text, not the idea. See the FAQ sections
+“Does this protect my idea or prove authorship?” and “Public disclosure and
+patents”.
+
 ## 1. Choose a standard
 
 - **PIBUS** — the idea does something useful: a product, service, technology,
@@ -29,6 +40,9 @@ Make sure the file is saved as **UTF-8**.
 
 ## 3. Fill the five core fields
 
+The field names are shared by both standards. The habits in this table fit
+PIBUS; for ARTIS, see the next subsection.
+
 | Field | What to write | Good habit |
 | --- | --- | --- |
 | `title` | The essence of the idea in one line | Write a concrete claim, not a slogan |
@@ -36,6 +50,19 @@ Make sure the file is saved as **UTF-8**.
 | `tags` | 3–7 keywords for search | Use lowercase, avoid duplicates |
 | `origin` | The context and trigger: how did the idea appear? | A specific situation beats a general statement |
 | `why` | What value it creates and for whom | Say who benefits and what changes |
+
+### ARTIS: how to fill the same fields
+
+The same five fields describe a creative idea. The criteria are still lenses,
+not extra required fields. For an ARTIS card:
+
+| Field | What to write for a creative idea |
+| --- | --- |
+| `title` | The name or image of the work or concept. It may be evocative; it does not have to explain itself. |
+| `teaser` | A logline or hook: a promise of a story, image, or emotion that makes the reader ask “what happens next?” |
+| `tags` | Genre, mood, format, theme, and short references that help the right reader find it. |
+| `origin` | The personal experience, cultural code, image, or event the idea grew from. It does not have to be autobiographical. |
+| `why` | What it evokes and might leave behind: emotion, a shift in perception, cultural trace, audience, and possible formats. |
 
 Keep the required fields from the example unchanged:
 
@@ -89,6 +116,8 @@ No Node.js? Any JSON Schema 2020-12 validator can check the file against
 - Writing a full business plan inside `why`. A card is a starting point for a
   conversation, not a substitute for a plan.
 - Using PIBUS for a purely aesthetic work or ARTIS for a functional product.
+- Applying the PIBUS habits to an ARTIS card: a creative title may be an image,
+  and a teaser may be a logline rather than a problem statement.
 - A title like "a revolution in everything" instead of a specific idea.
 - Tags that describe the format ("idea", "pibus") rather than the topic.
 - Putting platform-specific fields at the top level. Use `extensions`.
@@ -97,4 +126,5 @@ No Node.js? Any JSON Schema 2020-12 validator can check the file against
 
 - Read the [field reference](../spec/README.md).
 - Read the [PIBUS](../spec/pibus.md) and [ARTIS](../spec/artis.md) criteria.
+- Check the [decision log](../DECISIONS.md) for scope choices and deferred features.
 - See the [FAQ](faq.md) for common questions.

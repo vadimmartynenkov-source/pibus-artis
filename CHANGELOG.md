@@ -8,7 +8,21 @@ and the standard uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- `DECISIONS.md` — scope decisions and deliberately deferred directions for
+  v0.1.0.
+- FAQ entries on Innovation versus Transcendence and on searching for similar
+  works.
+- A publication warning and ARTIS field guidance in both quick starts.
+
+### Changed
+
+- README and specification now state the one-line distinction: PIBUS describes
+  what an idea does; ARTIS describes what it evokes.
+- ARTIS clarifies the difference between method/form innovation and cultural
+  transcendence, and gives guidance for filling the shared fields.
+- ROADMAP, CONTRIBUTING, and GOVERNANCE link to the decision log.
 
 ## [0.1.0] — 2026-12-16
 

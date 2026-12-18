@@ -49,6 +49,22 @@ Not in v0.1.0. Pick the standard that matches the dominant value. A hybrid
 profile may be considered later if real use shows the need. In the meantime,
 you can create two files or record additional context in `extensions`.
 
+## How does Innovation differ from Transcendence?
+
+Innovation asks what is new or non-obvious in method, form, genre, or
+technique relative to the closest analogues — “how is it made?”
+Transcendence asks what might change in how people see, feel, or remember —
+“what could it leave behind?” They are independent: a new technique may leave
+little cultural trace, and a familiar form may still change how people see
+something. Transcendence is not a religious or mystical claim. An assessment
+of it is a hypothesis about potential, not a guarantee.
+
+## Must I search for similar works?
+
+It is useful due diligence, but the standard does not require a search for
+similar works and cannot certify originality or non-infringement. If it helps,
+record the nearest analogues in `extensions` or in a separate worksheet.
+
 ## What about images, video, audio, or code?
 
 v0.1.0 describes text. Media files are not part of the core format. A platform

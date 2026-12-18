@@ -29,6 +29,10 @@ small, reversible changes.
 4. **Transparency.** Every release has a changelog entry. Breaking changes
    include migration notes.
 
+Scope decisions are summarized in [DECISIONS.md](DECISIONS.md). It is a
+non-normative record; changing a decision follows the same issue and comment
+process as a specification change.
+
 ## Becoming a maintainer
 
 There is no fixed quota. A contributor may be invited after a track record of

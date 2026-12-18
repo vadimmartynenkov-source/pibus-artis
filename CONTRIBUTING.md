@@ -5,6 +5,11 @@ clear examples and well-argued changes are more valuable than volume.
 
 By participating, you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+Before proposing a new field, profile, or platform feature, check
+[DECISIONS.md](DECISIONS.md) and [ROADMAP.md](ROADMAP.md). The decision log
+records what is intentionally outside v0.1.0 and what evidence would justify
+revisiting it.
+
 ## Ways to contribute
 
 - **Add an example.** The easiest and most useful contribution. Copy a file
@@ -35,7 +40,9 @@ to publish, or text you do not have the right to share.
 
 Specification changes have a higher bar than examples and fixes.
 
-1. Open an issue using the **Spec change proposal** template.
+1. Open an issue using the **Spec change proposal** template. Refer to the
+   relevant entry in [DECISIONS.md](DECISIONS.md) if the proposal changes a
+   recorded decision.
 2. Describe the problem, a concrete use case, and the proposed change.
 3. State the compatibility impact: does this break existing files?
 4. Wait for comments. Small, non-breaking changes may be merged quickly;

@@ -19,6 +19,8 @@ Think of it as an *OpenAPI for ideas*: a shared description layer, not a marketp
 | **PIBUS** | Applied ideas: products, services, technologies, business models, process improvements | **P**ractical · **I**nnovative · **B**rief · **U**nderstandable · **S**pecific |
 | **ARTIS** | Creative ideas: film, design, music, fiction, architecture, performance | **A**esthetic · **R**esonance · **T**ranscendence · **I**nnovative · **S**torytelling |
 
+In one line: **PIBUS describes what an idea does; ARTIS describes what it evokes.**
+
 Both standards use the same core fields:
 
 | Field | Required | What it answers |
@@ -90,6 +92,7 @@ spec/       specifications and JSON Schemas
 examples/   ready-to-validate idea cards
 tools/      zero-dependency validator
 docs/       quick start, FAQ, implementation notes
+DECISIONS.md scope decisions and deliberately rejected directions
 ```
 
 ## Status
@@ -98,9 +101,11 @@ docs/       quick start, FAQ, implementation notes
 
 This is an intentionally small first version. The goal is to learn from real use before adding features. See [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), and the [changelog](CHANGELOG.md).
 
+Scope choices and deliberately deferred features are recorded in [DECISIONS.md](DECISIONS.md).
+
 ## Contribute
 
-Examples, translations, validator implementations, and well-argued specification changes are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). Be respectful: see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Examples, translations, validator implementations, and well-argued specification changes are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md); before proposing a field or profile, check [DECISIONS.md](DECISIONS.md). Be respectful: see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## License
 

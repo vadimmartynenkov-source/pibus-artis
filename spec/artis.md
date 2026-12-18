@@ -13,7 +13,8 @@ aesthetic, emotional, or narrative.
 The name is an acronym for five criteria: **A**esthetic, **R**esonance,
 **T**ranscendence, **I**nnovative, **S**torytelling. The file structure is
 defined in [spec/README.md](README.md). This document defines the ARTIS-specific
-lens and the keys of the optional `selfAssessment`.
+lens and the keys of the optional `selfAssessment`. In one line: PIBUS
+describes what an idea does; ARTIS describes what it evokes.
 
 ## The five criteria
 
@@ -21,12 +22,39 @@ lens and the keys of the optional `selfAssessment`.
 | --- | --- | --- |
 | **Aesthetic** | Is it beautiful, distinctive, or sensorially appealing? | A clear visual, sonic, or material image; a recognisable style |
 | **Resonance** | Does it create a strong emotional or intellectual response? | The audience feels something specific: recognition, tension, inspiration, nostalgia, delight |
-| **Transcendence** | Does it go beyond the ordinary and leave a trace in culture? | A new way of seeing, a memorable world, or a form that outlives its genre |
-| **Innovative** | Does it contain a non-obvious approach or a new technique? | A fresh structure, genre mix, medium, or method rather than a copy of a known pattern |
+| **Transcendence** | Could it shift how people see or feel about a theme and leave a trace beyond the work itself? | A change in perception or meaning that could outlive the work: a lasting image, idea, or cultural reference |
+| **Innovative** | What is new or non-obvious relative to the closest analogues — in method, form, genre, theme, or medium? | A method, structure, genre mix, or technique that is clearly different from the nearest existing works |
 | **Storytelling** | Does it have a strong story, world, or character? | A clear dramatic question, a vivid world, or a character we want to follow |
 
-These criteria are evaluation lenses. The v0.1 schema does not require an
-author to score the idea. Scores are optional and self-reported.
+**Innovation and Transcendence ask different questions.** Innovation is about
+method and form relative to the closest analogues: “How is it made?”
+Transcendence is about meaning and cultural afterlife: “What could it leave
+behind?” They are independent: a new technique may leave little cultural trace,
+and a familiar form may still change how people see something. Transcendence
+here does not mean religious or mystical significance. An assessment of it is
+a hypothesis about potential, not a prediction or a guarantee.
+
+These criteria are evaluation lenses. The card fields say what to write; the
+criteria say what to notice. The v0.1 schema does not require an author to
+score the idea. Scores are optional and self-reported.
+
+## Filling the shared fields
+
+The field names are shared with PIBUS; the criteria are not additional fields.
+For a creative idea, the same five fields can be written as:
+
+- `title` — the name or image of the work or concept. It may be evocative; it
+  does not have to explain itself.
+- `teaser` — a logline or hook: a promise of a story, image, or emotion that
+  makes the reader want to know what happens next.
+- `tags` — genre, mood, format, theme, and short references that help the
+  right reader find the idea.
+- `origin` — the personal experience, cultural code, image, or event the idea
+  grew from. It does not have to be autobiographical.
+- `why` — what the idea evokes and what it might leave behind: emotion, a
+  shift in perception, cultural trace, audience, and possible formats.
+
+This is writing guidance, not an additional set of required fields.
 
 ## `selfAssessment`
 

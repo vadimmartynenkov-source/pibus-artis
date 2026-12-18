@@ -3,6 +3,9 @@
 The roadmap is intentionally short. It changes based on feedback from real use,
 not on a desire to add features.
 
+Scope decisions and deliberately deferred directions are recorded in
+[DECISIONS.md](DECISIONS.md).
+
 ## v0.1.0 — Draft / RFC (current)
 
 - Common structure for PIBUS and ARTIS.
