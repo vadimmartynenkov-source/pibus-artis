@@ -12,6 +12,8 @@ PIBUS & ARTIS — компактный открытый формат, в кот�
 
 > English version: [README.md](README.md)
 
+**Сайт:** <https://vadimmartynenkov-source.github.io/pibus-artis-site/ru.html> (English: <https://vadimmartynenkov-source.github.io/pibus-artis-site/>)
+
 ## Два стандарта, один формат
 
 | Стандарт | Для чего | Пять критериев |

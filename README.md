@@ -12,6 +12,8 @@ Think of it as an *OpenAPI for ideas*: a shared description layer, not a marketp
 
 > Русская версия: [README.ru.md](README.ru.md)
 
+**Website:** <https://vadimmartynenkov-source.github.io/pibus-artis-site/> (English by default; [Russian page](https://vadimmartynenkov-source.github.io/pibus-artis-site/ru.html))
+
 ## Two standards, one format
 
 | Standard | For | Five lenses |
