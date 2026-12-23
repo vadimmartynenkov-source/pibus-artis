@@ -10,6 +10,8 @@ PIBUS & ARTIS is a small, open format for writing an idea down so that another h
 
 Think of it as an *OpenAPI for ideas*: a shared description layer, not a marketplace and not a patent system.
 
+The non-normative principles behind the format — including why rough and strange ideas deserve a place in it — are in [PHILOSOPHY.md](PHILOSOPHY.md).
+
 > Русская версия: [README.ru.md](README.ru.md)
 
 **Website:** <https://vadimmartynenkov-source.github.io/pibus-artis-site/> (English by default; [Russian page](https://vadimmartynenkov-source.github.io/pibus-artis-site/ru.html))
@@ -94,6 +96,7 @@ spec/       specifications and JSON Schemas
 examples/   ready-to-validate idea cards
 tools/      zero-dependency validator
 docs/       quick start, FAQ, implementation notes
+PHILOSOPHY.md  the author's non-normative principles
 DECISIONS.md scope decisions and deliberately rejected directions
 ```
 

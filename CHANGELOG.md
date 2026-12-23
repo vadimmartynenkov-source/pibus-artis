@@ -10,6 +10,9 @@ and the standard uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- `PHILOSOPHY.md` — the author's six non-normative axioms about the value of
+  ideas.
+- An FAQ entry on what to do when an idea seems foolish or unfinished.
 - `DECISIONS.md` — scope decisions and deliberately deferred directions for
   v0.1.0.
 - FAQ entries on Innovation versus Transcendence and on searching for similar

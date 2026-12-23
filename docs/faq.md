@@ -13,6 +13,14 @@ ideas easier to compare, search, validate, translate, and process with
 software. It also forces the author to state the context (`origin`) and the
 value (`why`) explicitly.
 
+## What if my idea seems foolish or unfinished?
+
+Write it down anyway. An idea's value is not fixed by its first draft: it can
+become clearer through development, feedback, and attempts to realise it. The
+format has no minimum-quality threshold, and `selfAssessment` is optional. If
+an idea still does not speak to you after you have explored it, choose another
+or invent your own. See [Philosophy of ideas](../PHILOSOPHY.md).
+
 ## Do I have to write in English?
 
 No. Idea content can be in any language; use the `language` field. Field names

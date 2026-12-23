@@ -10,6 +10,8 @@ PIBUS & ARTIS — компактный открытый формат, в кот�
 
 Это *OpenAPI для идей*: общий слой описания, а не биржа и не патентная система.
 
+Ценностные принципы, лежащие в основе формата, — в [PHILOSOPHY.md](PHILOSOPHY.md).
+
 > English version: [README.md](README.md)
 
 **Сайт:** <https://vadimmartynenkov-source.github.io/pibus-artis-site/ru.html> (English: <https://vadimmartynenkov-source.github.io/pibus-artis-site/>)
@@ -94,6 +96,7 @@ spec/       спецификации и JSON Schema
 examples/   готовые к проверке карточки идей
 tools/      валидатор без зависимостей
 docs/       быстрый старт, FAQ, заметки о реализациях
+PHILOSOPHY.md  ценности и принципы проекта (не нормативная часть)
 DECISIONS.md границы и осознанно отклонённые направления
 ```
 
